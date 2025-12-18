@@ -1,0 +1,11 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: "nestjs"
+    static_configs:
+      - targets: ["nestjs:3000"]
+
+  - job_name: "elysia"
+    static_configs:
+      - targets: ["elysia:3001"]

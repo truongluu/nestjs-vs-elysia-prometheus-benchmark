@@ -1,0 +1,8 @@
+{
+  "name": "elysia-benchmark",
+  "private": true,
+  "dependencies": {
+    "elysia": "latest",
+    "prom-client": "^15.0.0"
+  }
+}
